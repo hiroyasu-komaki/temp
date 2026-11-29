@@ -1,12 +1,12 @@
 # 契約区分の定義
 
-第4章 4.4 ステップ3で、ベンダー分析の行ごとに付ける「契約区分」の定義。第4章 4.5、施策マスタ（契約区分×シナリオ）、説明会資料（`proposal/vmo-briefing_v2.pptx` 13枚目「6つの契約区分」と16〜21枚目）の前提になる。
+第4章 4.4 ステップ3で、ベンダー分析の行ごとに付ける「契約区分」の定義。第4章 4.5、施策マスタ（契約区分×シナリオ）、説明会資料（`../proposal/vmo-briefing_v2.pptx` 13枚目「6つの契約区分」と16〜21枚目）の前提になる。
 
 ## 出典
 
 - ライセンス・SaaS〜オンプレ維持の5区分：`02_concepts/governance/it-cost-reduction` 第5章 5.2 の区分表（内容・コスト構造）
 - クラウド：本書で追加。it-cost-reduction ではクラウド領域を管掌外として扱ったため、5区分に含まれていない
-- 費用区分：予算台帳（`planning/opex_budget-sheet.xlsx`）の `cost_category`
+- 費用区分：予算台帳（`opex_budget-sheet.xlsx`）の `cost_category`
 
 ## 6つの区分
 

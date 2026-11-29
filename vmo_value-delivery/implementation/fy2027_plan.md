@@ -1,22 +1,20 @@
 # FY2027 予算起点の働きかけ（作業用）
 
-第4章（`../chapters/04_budget-driven-activity.md`）の進め方を、FY2027（2027年1月〜12月）の予算に適用するための作業用フォルダ。正本は第4章で、このフォルダには年度ごとの段取り・未決事項・作業ファイル・説明会資料を置く。
+第4章（`../chapters/04_budget-driven-activity.md`）の進め方を、FY2027（2027年1月〜12月）の予算に適用するための段取りと未決事項。正本は第4章で、ここには年度ごとの段取りと未決事項を置く。
 
-## ファイル
+## 使うファイル
 
 | ファイル | 内容 |
 |---|---|
-| `README.md` | このファイル（FY2027の段取りと未決事項） |
-| `contract-categories_definition.md` | 契約区分の定義（6区分と境界の判断）。第4章 4.5の前提 |
-| `planning/opex_budget-sheet.xlsx` | 来年度の予算台帳。ベンダー集計の元データ（第4章 4.4 ステップ1） |
-| `planning/vmo_population_FY2027_sample.xlsx` | 母集団ファイル。サンプル台帳で作成したもの。シートは 新規案件／ベンダー集計／ベンダー分析／施策マスタ（第4章 4.4）。黄色のセルが入力欄、灰色のセルが数式 |
-| `planning/vmo_purchasing-authority_check.xlsx` | 購買規程上の可否の確認表。結果は第1章 1.5.4のRACIへ反映する |
-| `planning/sfia-9_skills-profile-radar.xlsx` | SFIA 9 スキルプロファイル・レーダー（第2章 2.8.1） |
-| `proposal/vmo-briefing_v2.pptx` | IT部門向け説明会のスライド（本編21枚） |
-| `proposal/vmo-briefing_concerns.pptx`（`.pdf`） | 質疑で使う1枚（疑念と、VMOの想い） |
-| `proposal/vmo-briefing_script.md` | プレゼン用スクリプト |
-| `proposal/vmo-briefing_cost-curve_evidence.md` | 区分ごとのコスト曲線の裏付け（手元の根拠一覧。スライドには出典を載せない） |
-| `proposal/appendix/Vendor_Management_Playbook.pdf` | 参考資料 |
+| `../data/contract-categories_definition.md` | 契約区分の定義（6区分と境界の判断）。第4章 4.5の前提 |
+| `../data/opex_budget-sheet.xlsx` | 来年度の予算台帳。ベンダー集計の元データ（第4章 4.4 ステップ1） |
+| `../sample/vmo_population_FY2027_sample.xlsx` | 母集団ファイル。サンプル台帳で作成したもの。シートは 新規案件／ベンダー集計／ベンダー分析／施策マスタ（第4章 4.4）。黄色のセルが入力欄、灰色のセルが数式 |
+| `../data/vmo_purchasing-authority_check.xlsx` | 購買規程上の可否の確認表。結果は第1章 1.5.4のRACIへ反映する |
+| `../proposal/vmo-briefing_v2.pptx`（`.pdf`） | IT部門向け説明会のスライド（本編21枚） |
+| `../proposal/vmo-briefing_concerns.pptx`（`.pdf`） | 質疑で使う1枚（疑念と、VMOの想い） |
+| `../proposal/vmo-briefing_script.md` | プレゼン用スクリプト |
+| `../sources/vmo-briefing_cost-curve_evidence.md` | 区分ごとのコスト曲線の裏付け（手元の根拠一覧。スライドには出典を載せない） |
+| `../sources/Vendor_Management_Playbook.pdf` | 参考資料 |
 
 ## FY2027に効いてくる条件
 
@@ -30,7 +28,7 @@
 
 | 時期 | 作業 | 調達部門との情報連携 |
 |---|---|---|
-| 11月初旬（準備） | 説明会で、取り組み候補とアンケートを説明する（`proposal/`） | M1：説明内容の事前共有（済） |
+| 11月初旬（準備） | 説明会で、取り組み候補とアンケートを説明する（`../proposal/`） | M1：説明内容の事前共有（済） |
 | 11月中旬（2週間） | アンケートを実施する。案件担当が、担当する行ごとに実施可否・時期・実施できない理由を答える。並行して、目標の指標と測り方（第4章 4.3）、ベンダー名の名寄せ規則と契約とのキー、重要度の判定の進め方を決める。新規案件（ベンダーが空欄・TBD・Various）を洗い出す | |
 | 11月下旬 | 締め切り、回答をTier・契約区分ごとに取りまとめる | M2：回答の取りまとめ |
 | 12月上旬〜中旬 | 案件担当と個別にやり取りし、シグナルと依存度を一緒に確かめ、施策と時期を案件ごとに合意する。新規案件は、選定の時期・アプローチ・目指す目標指標を握る | M3：合意結果と、調達部門と協働する案件 |
@@ -46,6 +44,6 @@
 5. 削減の当年度の基準を確定予算とすることでよいか（予算編成で織り込んだ削減との二重計上の防止）
 6. ベンダー名の名寄せ規則と、予算の行と契約をつなぐキー
 7. Redの行を上げる会議体・所管と、その基準・頻度
-8. 調達部門との役割分担の確定（第1章 1.5.2の分担をたたき台に、`planning/vmo_purchasing-authority_check.xlsx` で確認し、第1章 1.5.4に反映する）
+8. 調達部門との役割分担の確定（第1章 1.5.2の分担をたたき台に、`../data/vmo_purchasing-authority_check.xlsx` で確認し、第1章 1.5.4に反映する）
 9. 実行計画と目標値を誰が承認し、どの場で報告するか
 10. 母集団ファイル（サンプル）を第4章に合わせる：分析の単位を契約区分にそろえる（列「区分（a〜e）」の記号を外す）、アンケートの回答の列を加える、施策マスタを第4章 4.8のシナリオ・シグナル・打ち手に合わせる（Tierごとの打ち手の列は外す）
