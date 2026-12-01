@@ -62,7 +62,7 @@
 | 既存資産の改修（推奨） | 改修分は③と同じく GDS、本体は移管元 | 改修分は GDS |
 
 - 設備投資の予算は予算移管の対象にしない。新規案件を GDS が管理することで、年を追って管理の主体が GDS に移っていく。
-- 設備投資の予算そのものは移さないが、設備予算に記載された減価償却費のうち、今後取得する資産（取得予定・将来取得・既存資産の改修分）の分は、計上先を GDS に変える。移管の稟議とは別の手続きで、FinanceBP が財務経理と行う。対象の案件は担当BP がカウンターパートと確かめる（紐づく契約・業務はないので確認だけ）。案内は [Teams 投稿](./template/03-teams-post-depreciation.md) で行う。
+- 設備投資の予算そのものは移さないが、設備予算に記載された減価償却費のうち、今後取得する資産（取得予定・将来取得・既存資産の改修分）の分は、計上先を GDS に変える。移管の稟議とは別の手続きで、FinanceBP が財務経理と行う。対象の案件は担当BP がカウンターパートと確かめる（紐づく契約・業務はないので確認だけ）。案内は [Teams 投稿](./template/02-teams-post-details.md) で行う。
 
 ---
 
@@ -83,7 +83,7 @@
 ```
 budget-transfer/
 ├─ README.md                                      このファイル
-├─ todo-ringi.md                                  移管の稟議までの段取り（12月の Todo）
+├─ todo-ringi.md                                  予算移管の準備の段取り（2026-12-02 〜 2027-01 末の Todo）
 ├─ kickoff/                                       【追補】最新の考え方（全文書の基準）
 │  ├─ IT予算移管の要点_予算ガイドライン追補.pptx     追補「IT予算移管の要点」（8枚。位置付け、更新履歴、扱うこと、11月〜12月の進め方、移管後の役割分担、役割分担プレイブック、固定資産）
 │  ├─ IT予算移管の要点_予算ガイドライン追補.pdf      PDF 版（pptx を直したら書き出し直す）
@@ -103,9 +103,9 @@ budget-transfer/
 │  ├─ 12-handbook.pptx                            移管元ガイド（BTR-F-12。各ファンクション向けの説明）
 │  └─ 14-glossary.md                              用語集（BTR-F-14）
 ├─ template/
-│  ├─ 01-mail-budget-owners.md                    予算管理責任者への一斉メール（事前確認の依頼）
-│  ├─ 02-teams-post-gds.md                        GDS 向け Teams 投稿（一斉メールの引用と、問い合わせへの対応）
-│  └─ 03-teams-post-depreciation.md               GDS 向け Teams 投稿（設備予算の減価償却費の計上先の確認の依頼）
+│  ├─ 01-mail-budget-owners.md                    移管元の予算管理者への一斉メール（12/24。最終確認と1月の作業のお知らせ）
+│  ├─ 02-teams-post-details.md                    GDS 向け Teams 投稿①（12/3。進め方の詳細と、担当BP への確認のお願い）
+│  └─ 03-teams-post-mail-sent.md                  GDS 向け Teams 投稿②（12/24。一斉メールのお知らせ）
 └─ appendix/
    ├─ 01-post-transfer-operating-model.md         予算移管後の役割分担（BTR-APX-01。追補 p.6・p.7 の詳細）
    └─ 02-principle-evidence.md                    プロセスオーナー原則の根拠（BTR-APX-02。GxP・J-SOX の情報ソース。参考）
@@ -127,7 +127,7 @@ budget-transfer/
 
 列や数式を変えるときは、先に [予算移管シート 仕様](./ledger/budget_transfer_sheet_spec.md) を直す。
 
-事前確認では、S&G が template/ の2つのテンプレートを使う。まず [一斉メール](./template/01-mail-budget-owners.md) を GDS部門長の名前で予算管理責任者に送り（各移管元の部門責任者は CC で稟議のお知らせ）、続けて [Teams 投稿](./template/02-teams-post-gds.md) でそのメールを GDS の全員に共有する。問い合わせは担当BP と所属チームで受け、解決できないものだけをチャネルのスレッドで S&G に連携してもらう。
+事前確認では、S&G が template/ の2つのテンプレートを使う。まず [一斉メール](./template/01-mail-budget-owners.md) を GDS部門長の名前で予算管理責任者に送り（各移管元の部門責任者は CC で稟議のお知らせ）、続けて [Teams 投稿](./template/03-teams-post-mail-sent.md) でそのメールを GDS の全員に共有する。問い合わせは担当BP と所属チームで受け、解決できないものだけをチャネルのスレッドで S&G に連携してもらう。
 
 ---
 
