@@ -1,7 +1,0 @@
-.DS_Store
-.venv/
-__pycache__/
-*.pyc
-
-# ISACA 個人ライセンスの原典（共有しない）
-_ref/
