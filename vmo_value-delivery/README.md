@@ -4,7 +4,7 @@
 
 このフォルダには、企業IT組織におけるVMO（Vendor Management Office）の定義・導入・役割・予算起点の働きかけをまとめた本編と、IT部門向け説明会の資料、独立した参照用の付録、台帳・定義などのデータ、参照した外部資料、そして年度ごとに第4章を当てはめるための段取りが含まれています。構成は concept-template に従っています。
 
-VMOを日々運営するための文書（Runbook・Playbook・用語集・年間カレンダー・決定記録と、相談受付テンプレート・実務様式）は、隣の `vmo_runbook` に分けて置いています。憲章・業務フロー定義などの規定も、これから `vmo_runbook` に整備します。本編の第3章は、それらの前提となる役割と実務の概要だけを扱います。
+VMOを日々運営するための文書（Runbook・Playbook・ベンダー選定の手引き・用語集・年間カレンダー・決定記録と、相談受付テンプレート・ベンダー選定の様式・実務様式）は、隣の `vmo_runbook` に分けて置いています。憲章・業務フロー定義などの規定も、これから `vmo_runbook` に整備します。本編の第3章は、それらの前提となる役割と実務の概要だけを扱います。
 
 ## フォルダ構成
 
@@ -85,6 +85,8 @@ vmo_value-delivery/
 
 `data/` には、第4章で使う契約区分の定義と来年度の予算台帳、第1章 1.5.4 のRACIを固めるための購買規程上の可否の確認表、第2章 2.8.1 の SFIA 9 レーダーを置いています。`sample/` の母集団ファイルは、サンプル台帳から第4章 4.4 の手順で作った見本です。FY2027 に第4章を当てはめるときの段取りと未決事項は、`implementation/fy2027_plan.md` にまとめています。
 
+VMOが支援した案件で実際に使った資料は、隣の [`vmo-practice`](../vmo-practice/README.md) に案件ごとに分けて置いています。いまあるのは、採用管理システムの導入ベンダーの選定を支援したときの資料です。ほかの案件でも使える進め方は、`vmo_runbook` の [ベンダー選定の手引き](../vmo_runbook/chapters/06_vendor-selection-guide.md) にあります。次の案件で照会やRFIを作るときは、そこにある資料を書き換えるのではなく、`vmo_runbook` のひな形を使ってください。
+
 ## 正本と更新のルール
 
 - 本文の正本は `chapters/` の Markdown。第2章の図版（`images/02_model-*.png`）は `src/three_models_chart.py` で生成したもので、式やパラメータを変えるときはスクリプトと第2章 2.11節を同時に更新し、スクリプトを実行して画像を作り直す
@@ -93,6 +95,7 @@ vmo_value-delivery/
 - 図版を生成するプログラムは、concept-template の標準にはない `src/` に置く（第2章の図版を式から再現するため）
 - 説明会資料（`proposal/`）で考え方や進め方を変えたときは、第1章・第4章にも反映する
 - `vmo_runbook` の運営文書は、本編を上位文書として参照する（憲章・業務フロー定義を作るまでの暫定）。担当ごとのRunbookは、業務に要る本編の定義・基準を §6 に転記している。本編の定義や役割を変えたときは、`vmo_runbook` の各Runbookの §6、Playbook、用語集にも反映する
+- `vmo-practice` は案件ごとの記録で、正本ではない。案件から得た進め方や判断の目安は、`vmo_runbook` のベンダー選定の手引きと様式集に反映する
 - HTML版は持たない
 
 ## 目的別の案内
@@ -109,6 +112,8 @@ vmo_value-delivery/
 
 受付担当・基盤担当が日々の業務で使う文書は、隣の `vmo_runbook` にあります。Runbook と Playbook は担当ごとに分かれており、それぞれが自分の担当の文書だけを見て業務を進められるよう、本編の定義や基準のうち業務に要る部分は各Runbookに転記しています。本編の定義や基準を変えたときは、`vmo_runbook` の各Runbookの §6 も直してください。相談者に記入を依頼するテンプレートや、台帳・評価・チェックリスト・案件記録の様式も `vmo_runbook` の `template/` にあります。
 
+相談を引き継いだL2がベンダーの選定を支援するときは、同じ `vmo_runbook` の [ベンダー選定の手引き](../vmo_runbook/chapters/06_vendor-selection-guide.md) を使います。
+
 ### 知りたいことから読む
 
 | 知りたいこと | 読む箇所 |
@@ -121,8 +126,9 @@ vmo_value-delivery/
 | VMOをどう立ち上げ、育てるか | [第2章 2.7〜2.10](chapters/02_introduction.md#27-目指す水準) |
 | VMOの担当者は誰が何をするのか | [第3章 3.1 VMOの4つの役割](chapters/03_roles.md#31-vmoの4つの役割)、[3.3 基盤業務](chapters/03_roles.md#33-相談に応じるための基盤業務) |
 | 相談を受けてから完了までの流れ | [第3章 3.2 相談を受けるときの共通の型](chapters/03_roles.md#32-相談を受けるときの共通の型) |
+| ベンダーの選定をどう進めるか（照会、RFI、RFPを省けるかの判断） | `vmo_runbook` の [ベンダー選定の手引き](../vmo_runbook/chapters/06_vendor-selection-guide.md) |
 | ベンダーごとの手のかけ方 | [第1章 1.4.2 ベンダーのTier](chapters/01_definition.md#142-ベンダーのtier) |
 | 契約区分ごとに何をするか | [第4章 4.5〜4.8](chapters/04_budget-driven-activity.md#45-契約区分と打ち手の型) |
 | 来年度の予算でコストを下げるには | [第4章 予算起点の働きかけ](chapters/04_budget-driven-activity.md) |
-| 相談受付や契約の様式・チェックリスト | `vmo_runbook` の `template/`（相談受付テンプレート集、実務様式集） |
+| 相談受付や契約の様式・チェックリスト | `vmo_runbook` の `template/`（相談受付テンプレート集、ベンダー選定の様式集、実務様式集） |
 | SLA・サポート体制・データ保護の契約の論点 | [付録C](appendix/C_support-model-comparison.md)、[付録D](appendix/D_sow-sla.md)、[付録E](appendix/E_data-protection.md) |

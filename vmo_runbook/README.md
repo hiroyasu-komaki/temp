@@ -41,7 +41,7 @@ vmo_runbook/
 │   ├── consultation-templates.md           相談受付テンプレート集：相談の切り分け、最初に聞き取る項目、相談の種類別の情報提供依頼
 │   ├── reply-mail-templates.md             返信メールの型：受け取りの返信、聞き取りの申し込み、記入の依頼、代行の依頼への返信
 │   ├── practice-forms.md                   実務様式集：台帳の項目、評価・比較・レビュー、契約開始・終了のチェックリスト、案件記録、RFI回答比較表、1社選定の判定表
-│   ├── vendor-selection-templates.md       ベンダー選定の様式集：製品ベンダーへの照会依頼文、RFIのひな形
+│   ├── vendor-selection-templates.md       ベンダー選定の様式集：製品ベンダーへの照会依頼文、RFIとRFPのひな形
 │   └── coach-agent-instructions.md         VMO受付コーチ（Copilotのエージェント）の指示文
 │
 └── data/                                台帳・日程などの構造データ
